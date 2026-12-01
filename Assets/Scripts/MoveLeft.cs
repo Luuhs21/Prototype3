@@ -9,6 +9,7 @@ public class MoveLeft : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        //call the playercontroller script
         playerControllerScript = GameObject.Find("Player").GetComponent<PlayerController>();
     }
 
